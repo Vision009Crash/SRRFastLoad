@@ -80,3 +80,9 @@ Big thanks to [Aidanamite](https://github.com/Aidanamite) for Simple Resource Re
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+
+
+##Why its not on SoDOFF server?
+
+Well, I don't use it. But you can install the mod here. If you find it.
