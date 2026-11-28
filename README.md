@@ -80,9 +80,3 @@ Big thanks to [Aidanamite](https://github.com/Aidanamite) for Simple Resource Re
 ## License
 
 MIT, see [LICENSE](LICENSE).
-
-
-
-## Why its not on SoDOFF server?
-
-Well, I don't feel like it. Also my discord is only to install mods. But you can install the mod here. If you find it. Also you can share it to friends who have infinite amount of mods.
