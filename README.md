@@ -22,9 +22,9 @@ My setup: 149 resource packs, about 2.1 GB, around 2000 textures.
 
 | | SRR loading time |
 |---|---|
-| Without this plugin | ~365 s |
-| First start with the plugin | ~270 s |
-| Every start after that | **~34 s** |
+| Without this plugin | ~few minutes with many mods |
+| First start with the plugin | ~a bit faster |
+| Every start after that | **~few seconds** |
 
 You can check your own time in `BepInEx/LogOutput.log`. Look for a line like this:
 
