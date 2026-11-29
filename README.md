@@ -63,13 +63,6 @@ If something looks wrong, try setting `TextureCache = false` in the config first
 
 One technical note: the plugin's ID is `aa.srrfastload`. The "aa" is on purpose. BepInEx loads plugins in alphabetical order, and this one has to load before SRR does.
 
-## Building it yourself
-
-You'll need the .NET SDK and a School of Dragons install with BepInEx, because the project uses the game's DLLs.
-
-```
-dotnet build -c Release -p:GamePath="C:\path\to\School of Dragons"
-```
 
 The built DLL is copied straight into your game's `BepInEx/plugins` folder. Add `-p:DeployToGame=false` if you don't want that. `pack-release.ps1` builds the release zip.
 
