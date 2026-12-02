@@ -68,8 +68,7 @@ The built DLL is copied straight into your game's `BepInEx/plugins` folder. Add 
 
 ## Thanks
 
-Big thanks to [Aidanamite](https://github.com/Aidanamite) for Simple Resource Replacer, great mod. My work is just an unofficial add-on that speeds it up, and it's not affiliated with SRR. Also mention to the [BepInEx](https://github.com/BepInEx/BepInEx) and [HarmonyX](https://github.com/BepInEx/HarmonyX) folks.
-
+Thanks to [Aidanamite](https://github.com/Aidanamite) for Simple Resource Replacer, great mod. My work is just an unofficial add-on that speeds it up, and it's not affiliated with SRR.
 ## License
 
 MIT, see [LICENSE](LICENSE).
